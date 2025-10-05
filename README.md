@@ -1,47 +1,55 @@
-![Netlify examples](netlify-badge-examples.png)
+# S_LEM - ジュエリーOEM ウェブサイト
 
-# Netlify Feature Tour
+## 概要
+S_LEMは国内最高峰のジュエリーOEMメーカーのウェブサイトです。日本の伝統的な職人技と最先端の製造技術を融合し、お客様のブランドに完全にカスタマイズされた高品質なジュエリーを提供いたします。
 
-**Access this demo site**: https://feature-tour.netlify.app
+## 特徴
+- 完全国内生産
+- 小ロット対応（1個から）
+- デザインサポート
+- 短納期かつ高品質
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/fad6792e-1c44-44db-bd79-ea74b42b0f89/deploy-status)](https://app.netlify.com/sites/feature-tour/deploys)
-
-## About this example site
-
-This site provides a path to get started learning about Netlify features.
-
-- 📚 [Docs Getting Started Tutorial](https://docs.netlify.com/get-started/?utm_medium=social&utm_source=github&utm_campaign=devex-ph&utm_content=devex-examples)
-
-## Speedily deploy your own version
-
-Deploy your own version of this example site by selecting the Deploy to Netlify Button below. This will automatically:
-
-- Clone a copy of this repo to your own GitHub account
-- Create a new project in your [Netlify account](https://app.netlify.com/?utm_medium=social&utm_source=github&utm_campaign=devex&utm_content=devex-examples), linked to your new repo
-- Create an automated deployment pipeline to watch for changes on your repo
-- Build and deploy your new site
-
-[![Deploy To Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify/netlify-feature-tour&utm_medium=social&utm_source=github&utm_campaign=devex&utm_content=devex-examples)
-
-## Install and run this example locally
-
-You can clone this example repo to explore its features and implementation and to run it locally.
-
-```shell
-
-# 1. Clone the repository to your local development environment
-git clone git@github.com:netlify/feature-tour.git
-
-# 2. Move into the project directory
-cd feature-tour
-
-# 3. Install code dependencies
-npm install
-
-# 4. Install the Netlify CLI to let you locally serve your site using Netlify's features
-npm install -g netlify-cli
-
-# 5. Serve your site using Netlify Dev
-netlify dev
-
+## ファイル構成（公開用）
 ```
+├── index.html              # メインページ
+├── privacy-policy.html     # プライバシーポリシー
+├── terms-of-service.html   # 利用規約
+├── robots.txt             # SEO設定
+├── sitemap.xml           # サイトマップ
+├── favicon.svg           # ファビコン
+├── logo.png              # ロゴ
+├── header-image.png      # デスクトップ版ヘッダー
+├── mobile-header.png     # モバイル版ヘッダー
+├── sozai.png            # 幾何学図形
+├── gazou.png            # メイン画像
+├── scroll-icon.png      # スクロールアイコン
+├── instagram-icon.png   # Instagramアイコン
+└── archive-images/      # アーカイブ画像（7枚）
+    ├── IMG_2656.jpeg
+    ├── DSC07066.JPG
+    ├── DSC07029.JPG
+    ├── DSC06486.JPG
+    ├── DSC05645.JPG
+    ├── DSC00839.JPG
+    └── 3Q0A7278.JPG
+```
+
+## 技術仕様
+- HTML5
+- CSS3 (Flexbox, Grid)
+- JavaScript (ES6+)
+- レスポンシブデザイン
+- SEO最適化
+- モバイル対応
+
+## デプロイ方法（推奨：Netlify）
+1. Netlify.comにアクセス
+2. 上記ファイルを全てドラッグ&ドロップ
+3. 自動でURL生成（例: https://amazing-name-123456.netlify.app）
+4. カスタムドメイン設定（オプション）
+
+## 連絡先
+- Email: salem.jewellers.jp@gmail.com
+- Address: 107 Chiharu Bldg. Jingumae Shibuya-ku Tokyo-to
+- Hours: 12:00~20:00
+- Instagram: https://www.instagram.com/s_lem_design/
